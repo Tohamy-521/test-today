@@ -1,0 +1,223 @@
+:root {
+    --main-color: #18aaff;
+    --background-color: gray;
+    --background2-color: #F4F4F5;
+    --White-color: white;
+    --black-color: black;
+    --blure-button: #ffffff33;
+    --dark-white: #ccc;
+    --light-mode: white;
+    /* light-mode */
+    --box-shadow1: #00000028;
+    --box-shadow2: #0000000d;
+    --box-shadow3: #ffffffe6;
+}
+.light-mode {
+    background-color: white;
+}
+/* Start Header */
+.light-mode header{
+    box-shadow:
+    inset 5px 5px 10px #cccccc,
+    20px 20px 20px var(--box-shadow2),
+    20px 20px 30px var(--box-shadow2),
+    inset -2px -2px 25px white;
+
+    backdrop-filter: blur(30px);
+
+    /* inset 20px 20px 20px var(--box-shadow1),
+    20px 20px 20px var(--box-shadow2),
+    20px 20px 30px var(--box-shadow2),
+    inset -20px -20px 25px var(--box-shadow3); */
+    
+    background-color: #ffffff31;
+}
+.light-mode ul > li > a{
+    color: var(--main-color);
+}
+.light-mode ul > li > a span,
+.light-mode ul button::after {
+    background: linear-gradient(to bottom, transparent, transparent,transparent, var(--background2-color), var(--background2-color));
+}
+.light-mode   header>.hamburger > div > div{
+    background-color: var(--main-color);
+}
+/* End Header */
+/*============================================================================= */
+/* Start Section-1 */
+.light-mode .sec-1{
+    /* background: linear-gradient(to left, var(--White-color), var(--main-color), var(--White-color), var(--White-color)); */
+    background: linear-gradient(to left, var(--background2-color), var(--main-color), var(--background2-color), var(--background2-color));
+}
+.light-mode .container-1 > .div-photo > img{
+    filter: drop-shadow(0px 0px 1px var(--main-color));
+}
+.light-mode .code-background{
+    opacity: .5;
+}
+.light-mode .code-line {
+    color: var(--cursor-color, var(--background-color));
+    text-shadow: 0 0 5px var(--cursor-color, var(--background-color));
+}
+/* End Section-1 */
+/*============================================================================= */
+/* Start Section2 */
+.light-mode .my-name > p{
+    color: var(--background-color);
+}
+.light-mode h2{
+    box-shadow:
+    inset 2px 5px 11px #0000001e,
+    15px 10px 25px var(--box-shadow2),
+    15px 10px 25px var(--box-shadow2),
+    inset -20px -20px 25px var(--White-color);
+    background: linear-gradient(to left, #e2e2e2, var(--main-color), #e2e2e2, #e2e2e2);
+}
+.light-mode .download-btn,
+.light-mode .whatsApp-btn {
+    background: linear-gradient(110deg, #e2e2e2, #e2e2e2, #e2e2e2, #e2e2e2, var(--main-color), #e2e2e2, #e2e2e2, #e2e2e2, #e2e2e2);
+    color: var(--background-color);
+    animation: moveGradient 3s linear infinite;
+    background-size: 200% 100%;
+    transition: .3s ease-in-out;
+    cursor: pointer;
+    box-shadow:
+    inset 2px 5px 11px #0000001e,
+    5px 5px 20px var(--box-shadow2),
+    5px 5px 20px var(--box-shadow2),
+    inset -20px -20px 25px var(--White-color);
+}
+@keyframes moveGradient {
+    0% {
+        background-position: 100% 0%;
+    }
+    100% {
+        background-position: -100% 0%;
+    }
+}
+/* End Section-2 */
+/*============================================================================= */
+/* Start Section-3 */
+.light-mode .sec-3,
+.light-mode .sec-5,
+.light-mode .sec-7 {
+    background-color: var(--background2-color);
+    position: relative;
+    z-index: 10;
+}
+.light-mode .clip{
+    width: 100%;
+    height: 200px;
+    transform: translateY(10px);
+    display: block !important;
+    pointer-events: none;
+}
+.light-mode .about-skills div {
+    backdrop-filter: blur(100px);
+    color: var(--background-color);
+    box-shadow: inset 2px 2px 15px #ccc;
+}
+.about-skills div span:nth-child(3) {
+    color: #8080807e;
+}
+
+/* End Section-3 */
+/*============================================================================= */
+/* Start Section-4 */
+
+
+
+
+
+
+/* End Section-4 */
+/*============================================================================= */
+/* Start Section-5 */
+
+.light-mode .h3 {
+    background: linear-gradient(to left, var(--background-color), var(--background-color), var(--main-color), var(--background-color), var(--background-color), var(--background-color));
+    text-align: center;
+    background-clip: text;
+    color: transparent;
+}
+
+/* End Section-5 */
+/*============================================================================= */
+/* Start Section-6 */
+
+/* End Section-6 */
+/*============================================================================= */
+/* Start Section-7 */
+.light-mode .form {
+    background-color: #e2e2e2;
+    box-shadow: 
+    inset 20px 20px 20px #0000000d,
+    25px 35px 20px #0000000d,
+    25px 30px 30px #0000000d,
+    inset -20px -20px 25px #ffffffe6;
+}
+.light-mode .login-box {
+    h3 {
+        color: var(--background-color);
+    }
+}
+.light-mode .input-box {
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        box-shadow: inset 2px 5px 10px #0000001e;
+        caret-color: var(--background-color);
+        color: var(--background-color);
+    }
+    textarea {
+        border-radius: 25% 70% 54% 45% / 33% 57% 32% 62%;
+    }
+}
+.light-mode input~label {
+    color: var(--background-color);
+}
+.light-mode textarea {
+    &::placeholder {
+        color: var(--background-color);
+    }
+}
+.light-mode input.active~label {
+    background-color: #e2e2e2;
+}
+
+.light-mode .reset button {
+    background-color: var(--main-color);
+    box-shadow:
+    15px 20px 15px #01b4ff1a,
+    15px 25px 25px #01b4ff1a,
+    inset -10px -10px 15px white;
+}
+.light-mode .send button {
+    background-color: var(--main-color);
+    box-shadow:
+    15px 20px 15px #01b4ff1a,
+    15px 25px 25px #01b4ff1a,
+    inset -10px -10px 15px white;
+}
+.light-mode .text-contain-7 {
+    color: var(--background-color);
+}
+.light-mode .icon-social {
+    background-color: var(--background-color);
+}
+/*============================================================================= */
+/* Start Footer */
+.light-mode footer{
+    background-color: var(--background2-color);
+}
+.light-mode footer::before{
+    height: 2px;
+    background: linear-gradient(to left, var(--background-color), var(--main-color), var(--background-color), var(--background-color));
+}
+.light-mode .text-footer {
+    background: linear-gradient(to left, var(--background-color), var(--main-color), var(--background-color), var(--background-color));
+    background-clip: text;
+    color: transparent;
+}
+/* End Footer */
+/* End light-mode */

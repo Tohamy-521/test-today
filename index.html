@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="description" content="Personal portfolio and CV of Eng.Mohamed Eltohamy, a web developer and designer. Explore my skills, experience, and previous projects." />
+    <meta name="keywords" content="front-End, CV, portfolio, web developer , skills"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Mohamed Eltohamy" />
+    <meta name="robots" content="index, follow"/>
+    <meta charset="UTF-8" />
+    <!-- Open Graph -->
+    <meta property="og:description" content="Personal portfolio and CV of Eng.Mohamed Eltohamy, a web developer and designer. Explore my skills, experience, and previous projects."/>
+    <meta property="og:image" content="https://Tohamy-521.github.io/site/img/Profile-photo.PNG" />
+    <meta property="og:url" content="https://Tohamy-521.github.io/site"/>
+    <meta property="og:title" content="Mohamed Eltohamy"/>
+    <meta property="og:type" content="website"/>
+    <!-- icon-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/> -->
+    <!-- font-google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Acme&family=Cairo:wght@200..1000&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <!-- Logo-icon -->
+    <link rel="icon" type="image/png" href="img/My-logo.png" />
+    <!-- Css-style -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <!-- Css-light-mode -->
+    <link rel="stylesheet" href="CSS/light-mode.css">
+    <title>Mohamed Eltohamy</title>
+  </head>
+  <body>
+    <!-- Preloader Start -->
+    <!-- <div class="preloader"><img src="img/My-logo.png" loading="eager" alt="Logo" /></div>
+    <div class="content">
+      <div id="cursor-glow"></div> -->
+      <!--=============================================================================-->
+      <!-- Start Header -->
+      <header id="header">
+        <img class="logo-header" src="img/My-logo.png" alt="My Logo" title="This is my Logo">
+        <div class="hamburger" id="menu-toggle">
+          <div class="hamburger-child">
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+        </div>
+        <nav id="nav-links">
+          <ul>
+            <li><a href="#" class="color-a active"><i class="fa fa-home"></i> Home <span></span></a></li>
+            <li><a href="#about" class="color-a"><i class="fa-solid fa-address-card"></i> About <span></span></a></li>
+            <li><a href="#skills" class="color-a"><i class="fa-solid fa-user-gear"></i> Skills <span></span></a></li>
+            <li><a href="#projects" class="color-a"><i class="fa fa-tasks"></i> Projects <span></span></a></li>
+            <li><a href="#contact" class="color-a"><i class="fa-solid fa-comment"></i> Contact <span></span></a></li>
+            <button style="display: none;" id="lang-btn" class="active"> <i class="fa-solid fa-language"></i> <span id="lang-text"> Arabic </span></button>
+          </ul>
+          <div class="switch-div">
+            <label class="switch">
+              <input id="modeToggle" type="checkbox">
+              <div class="switch-slider"></div>
+              <div class="switch-dot-glass">
+                <div class="switch-dot-glass-filter"></div>
+                <div class="switch-dot-glass-specular"></div>
+                <svg >
+                  <filter id="lg-dist" x="0%" y="0%" width="100%" height="100%">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.015 0.015" numOctaves="3" seed="92" result="noise" />
+                    <feGaussianBlur in="noise" stdDeviation="1.5" result="blurred" />
+                    <feDisplacementMap in="SourceGraphic" in2="blurred" scale="90" xChannelSelector="R" yChannelSelector="G" />
+                  </filter>
+                </svg>
+              </div>
+            </label>
+          </div>
+        </nav>
+      </header>
+      <!-- End Header -->
+      <!--=============================================================================-->
+      <!-- Start Section-1 (Landing page)-->
+      <section class="sec-1">
+        <canvas class="hero-canvas" id="hero-canvas"></canvas>
+        <!-- Background code -->
+        <div id="code-background" class="code-background"></div>
+        <div class="container-1">
+          <div class="div-photo">
+            <img class="My-photo" src="img/Profile-photo.PNG" alt="My photo" title="This is my photo">
+          </div>
+          <h1>
+            <span>Welcome to</span> 
+            <span>my site</span>
+          </h1>
+        </div>
+      </section>
+      <!-- End Section-1 -->
+      <!--=============================================================================-->
+      <!-- Start Section-2 (About me) -->
+      <section class="sec-2">
+        <h2 id="about">About me</h2>
+        <div class="container-2">
+          <div class="my-name">
+            <div class="typing-div">
+              <p class="typing"></p>
+            </div>
+            <p class="hero-text">
+              I build modern, responsive, and interactive websites
+              using HTML, CSS, and JavaScript, focusing on clean code, smooth animations, performance optimization, and creating
+              user-friendly digital experiences that bring ideas to life.
+            </p>
+            <div class="btn-div-download">
+              <a href="https://api.whatsapp.com/send?phone=201063680423"><button class="whatsApp-btn"><i class="fa-solid fa-message"></i> Get in Touch</button></a>
+              <button class="download-btn"><i class="fa-solid fa-cloud-arrow-down"></i> Download CV</button>
+            </div>
+          </div>
+          <div class="hello-photo">
+            <script src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs" type="module"></script>
+            <dotlottie-player class="ai" src="https://lottie.host/0a139c70-31cc-4f04-bb76-94504e70f865/dm04UZ0iv8.lottie"
+            background="transparent" speed="1" loop autoplay></dotlottie-player>
+          </div>
+        </div>
+      </section>
+      <!-- End Section-2 -->
+      <!--=============================================================================-->
+      <!-- Start Section-3 (Skills) -->
+      <img class="clip" style="display: none;" src="img/icons/wave-haikei (2).png" alt="">
+      <section class="sec-3">
+        <h2 id="skills">Skills</h2>
+        <div class="container-3">
+          <h3 class="h3">This Section displays my skill content.</h3>
+          <div class="about-skills">
+
+            <div>
+              <span>+15</span>
+              <span>+Apps</span>
+              <span>Built & Deployed</span>
+            </div>
+
+            <div>
+              <span>10</span>
+              <span>+Clients</span>
+              <span>Satisfied</span>
+            </div>
+
+            <div>
+              <span>2</span>
+              <span>+Years</span>
+              <span>Experience</span>
+            </div>
+
+            <div>
+              <span>CS</span>
+              <span>Department</span>
+              <span>of University</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <!-- End Section-3 -->
+      <!--=============================================================================-->
+      <!-- Start Section-4 (Projects) -->
+      <section class="sec-4">
+        <h2 id="projects">Projects</h2>
+        <div class="container-4">
+        </div>
+      </section>
+      <!-- End Section-4 -->
+      <!--=============================================================================-->
+      <!-- Start Section-5 (Certificates) -->
+      <img class="clip" style="display: none;" src="img/icons/wave-haikei (2).png" alt="">
+      <section class="sec-5">
+        <h2 id="certificates">Certificates</h2>
+        <div class="container-5">
+          <h3 class="h3">This Section displays the content of the certificates.</h3>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+          
+              <div class="swiper-slide">
+                <div class="card-swiper">
+                  <a href="javascript:void(0)" onclick="openDoctor1()">
+                    <img src="img/Certification-img/fornt-end-mansoura.jpg" alt="">
+                  </a>
+                </div>
+              </div>
+              
+              <div class="swiper-slide">
+                <div class="card-swiper">
+                  <a href="javascript:void(0)" onclick="openDoctor1()">
+                    <img src="img/Certification-img/front-end-ieee.jpeg" alt="">
+                  </a>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card-swiper">
+                  <a href="javascript:void(0)" onclick="openDoctor1()">
+                    <img src="img/Certification-img/ecpc.jpg" alt="">
+                  </a>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card-swiper">
+                  <a href="javascript:void(0)" onclick="openDoctor1()">
+                    <img src="img/Certification-img/ecpc-team.jpeg" alt="">
+                  </a>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card-swiper">
+                  <a href="javascript:void(0)" onclick="openDoctor1()">
+                    <img src="img/Certification-img/ecpc.jpg" alt="">
+                  </a>
+                </div>
+              </div>
+          
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+      <!-- End Section-5 -->
+      <!--=============================================================================-->
+      <!-- Start Section-6 (My Serveces) -->
+      <section class="sec-6">
+        <h2 id="services">My Services</h2>
+        <div class="container-6">
+
+          <div class="item">
+            <div class="layer">
+              <h3>Website design from scratch</h3>
+              <p>Design and develop unique and customized websites that suit your business needs and reflect your visual identity.</p>
+              <span><i class="ri-code-s-slash-line ri-2x"></i></span>
+            </div>
+            <div class="item-request">
+              <p>Starting $</p>
+              <a href="#contact">Service request</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="layer">
+              <h3>Modifying and improving websites</h3>
+              <p>Updating and developing existing websites to improve their performance, user experience, and search engine compatibility.</p>
+              <span><i class="ri-layout-line ri-2x"></i></span>
+            </div>
+            <div class="item-request">
+              <p>Starting $</p>
+              <a href="#contact">Service request</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="layer">
+              <h3>Custom portfolio design</h3>
+              <p>Design a professional portfolio that showcases your skills and achievements in an attractive and distinctive way.</p>
+              <span><i class="ri-gallery-line ri-2x"></i></span>
+            </div>
+            <div class="item-request">
+              <p>Starting $</p>
+              <a href="#contact">Service request</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="layer">
+              <h3>Technical consulting</h3>
+              <p>Old technical consulting and website security testing to detect vulnerabilities and enhance protection</p>
+              <span><i class="ri-shield-check-line ri-2x"></i></span>
+            </div>
+            <div class="item-request">
+              <p>Starting $</p>
+              <a href="#contact">Service request</a>
+            </div>
+          </div>
+          
+          <div class="item">
+            <div class="layer">
+              <h3>Website speed optimization</h3>
+              <p>Improve your website’s loading speed and performance to ensure a smooth experience for users and better SEO ranking</p>
+              <span><i class="ri-speed-line ri-2x"></i></span>
+            </div>
+            <div class="item-request">
+              <p>Starting $</p>
+              <a href="#contact">Service request</a>
+            </div>
+          </div>
+          
+          <div class="item">
+            <div class="layer">
+              <h3>Landing page design</h3>
+              <p>Design high-converting landing pages to promote your products, services, or marketing campaigns effectively.</p>
+              <span><i class="ri-pages-line ri-2x"></i></span>
+            </div>
+            <div class="item-request">
+              <p>Starting $</p>
+              <a href="#contact">Service request</a>
+            </div>
+          </div>
+  
+        </div>
+      </section>
+      <!-- End Section-6 -->
+      <!--=============================================================================-->
+      <!-- Start Section-7 (Contact me) -->
+      <img class="clip" style="display: none;" src="img/icons/wave-haikei (2).png" alt="">
+      <section class="sec-7">
+        <canvas id="orbsCanvas2" class="orbsCanvas2"></canvas>
+        <h2 id="contact">Contact me</h2>
+        <div class="container-7">
+          <div class="contain-7">
+            <div class="form">
+              <div class="login-box">
+                <h3>Contact me</h3>
+                <form action="" id="contactForm" method="get">
+                  <div class="input-box">
+                    <input class="input" id="name" type="text" name="Name" autocomplete="off" >
+                    <label for="name">Name</label>
+                  </div>
+                  <div class="input-box">
+                    <input class="input" id="email" type="email" name="Email" autocomplete="off" >
+                    <label for="email">Email</label>
+                  </div>
+                  <div class="input-box textarea">
+                    <textarea type="text" name="Message" id="" placeholder="Message..." autocomplete="off"></textarea>
+                  </div>
+                </form>
+              </div>
+              <div id="form-fill" class="form-fill">Please fill out the form</div>
+            </div>
+            <div class="right">
+              <div class="satelite reset">
+                <button type="reset" form="contactForm">Reset</button>
+              </div>
+              <div class="satelite send">
+                <button type="submit" form="contactForm">Send <i class="fa fa-arrow-circle-right"></i></button>
+              </div>
+            </div>
+          </div>
+          <div id="form-success" class="form-success"></div>
+          <div class="text-contain-7">
+            <p>I am always delighted to work on creative ideas and ambitious projects. If you have a vision for a website or wish to
+            develop a professional software project, don’t hesitate to contact me through social media platforms or via the contact
+            form below.</p>
+          </div>
+          <div class="wrapper-social">
+              <a href="https://www.facebook.com/profile.php?id=100090911228572&mibextid=kFxxJD">
+                <div class="button-social">
+                  <div class="icon-social facebook"><i class="fa-brands fa-facebook-f"></i></div>
+                  <span>Facebook</span>
+                </div>
+              </a>
+              <a href="https://api.whatsapp.com/send?phone=201063680423">
+                <div class="button-social">
+                  <div class="icon-social whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+                  <span>Whatsapp</span>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/mohamed-eltohamy7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
+                <div class="button-social">
+                  <div class="icon-social linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
+                  <span>Linkedin</span>
+                </div>
+              </a>
+              <a href="https://github.com/Tohamy-521">
+                <div class="button-social">
+                  <div class="icon-social github"><i class="fa-brands fa-github"></i></div>
+                  <span>Github</span>
+                </div>
+              </a>
+              <a href="mailto:mohamedeltohamy521@gmail.com">
+                <div class="button-social">
+                  <div class="icon-social mail"><i class="fa-solid fa-envelope"></i></div>
+                  <span>Mail</span>
+                </div>
+              </a>
+            </div>
+        </div>
+      </section>
+      <!-- End Section-7 -->
+      <!--=============================================================================-->
+      <!-- Start footer-->
+      <footer>
+        <p class="text-footer">&copy; 2025 - 2026 By Eng.Mohamed Eltohamy </p>
+      </footer>
+      <!-- End footer-->
+      <button class="btn"><i class="fa fa-chevron-up"></i></button>
+    </div>
+    <!-- End Preloader -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+  </body>
+</html>
